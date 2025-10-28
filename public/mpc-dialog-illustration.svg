@@ -1,0 +1,19 @@
+<svg width="180" height="120" viewBox="0 0 180 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="10" y="20" width="160" height="90" rx="8" fill="#F0F0F0"/>
+<rect x="15" y="25" width="150" height="80" rx="5" fill="white"/>
+
+<rect x="25" y="35" width="130" height="60" rx="3" fill="#F8F8F8"/>
+
+<circle cx="90" cy="20" r="20" fill="#FFC107"/>
+<circle cx="90" cy="20" r="12" fill="#FFECB3"/>
+<path d="M90 15 C93 15 93 18 90 18 C87 18 87 15 90 15 Z" fill="#E0A800"/>
+<path d="M85 22 C88 20 92 20 95 22 C92 24 88 24 85 22 Z" fill="#E0A800"/>
+
+<rect x="40" y="50" width="100" height="8" rx="2" fill="#FFC107"/>
+<rect x="40" y="65" width="100" height="8" rx="2" fill="#FFC107"/>
+<rect x="40" y="80" width="100" height="8" rx="2" fill="#FFC107"/>
+
+<circle cx="100" cy="15" r="10" fill="#4285F4"/>
+<path d="M100 10 C102 10 102 12 100 12 C98 12 98 10 100 10 Z" fill="white"/>
+<path d="M97 17 C99 15 101 15 103 17 C101 19 99 19 97 17 Z" fill="white"/>
+</svg>
